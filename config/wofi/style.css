@@ -1,0 +1,46 @@
+window {
+  margin: 0px;
+  border: 1px solid rgba(91, 192, 222, 0.4); /* bleu clair transparent */
+  background-color: rgba(40, 42, 54, 0.85);   /* fond semi-transparent */
+}
+
+#input {
+  margin: 5px;
+  border: none;
+  color: #e0f7fa;
+  background-color: rgba(68, 71, 90, 0.7);    /* bleu-gris semi-transparent */
+}
+
+#inner-box, #outer-box {
+  margin: 5px;
+  border: none;
+  background-color: rgba(40, 42, 54, 0.85);
+}
+
+#scroll {
+  margin: 0px;
+  border: none;
+}
+
+#text {
+  margin: 5px;
+  border: none;
+  color: #e0f7fa; /* bleu très clair */
+}
+
+#entry.activatable #text {
+  color: #282a36;
+}
+
+#entry > * {
+  color: #e0f7fa;
+}
+
+#entry:selected {
+  background-color: rgba(68, 71, 90, 0.7); /* sélection semi-transparente */
+}
+
+#entry:selected #text {
+  font-weight: bold;
+}
+

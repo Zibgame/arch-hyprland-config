@@ -1,0 +1,39 @@
+{
+  "layer": "bottom",
+  "position": "bottom",
+  "modules-left": [
+    "custom/hyprland-launcher",
+    "custom/google-launcher",
+    "custom/nautilus-launcher",
+    "custom/kitty-launcher"
+  ],
+
+  "custom/hyprland-launcher": {
+    "exec": "echo '\uf002'",
+    "format": "{}",
+    "tooltip": "Lancer le lanceur Hyprland",
+    "on-click": "pkill wofi ; wofi --show drun >/dev/null 2>&1 &"
+  },
+
+  "custom/google-launcher": {
+    "exec": "echo '\uf1a0'",
+    "format": "{}",
+    "tooltip": "Lancer Google Chrome",
+    "on-click": "google-chrome-stable >/dev/null 2>&1 & disown"
+  },
+
+  "custom/nautilus-launcher": {
+    "exec": "echo ''",
+    "format": "{}",
+    "tooltip": "Lancer Nautilus",
+    "on-click": "nautilus >/dev/null 2>&1 & disown"
+  },
+
+  "custom/kitty-launcher": {
+    "exec": "echo ''",
+    "format": "{}",
+    "tooltip": "Lancer Kitty",
+    "on-click": "kitty >/dev/null 2>&1 & disown"
+  }
+}
+
